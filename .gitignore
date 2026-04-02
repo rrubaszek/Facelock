@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+src/models/weights/
+src/images/
+.qdrant_data/
+*.pth
+*.onnx
+requirements.txt
