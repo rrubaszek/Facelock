@@ -8,4 +8,3 @@ src/images/
 .qdrant_data/
 *.pth
 *.onnx
-requirements.txt
