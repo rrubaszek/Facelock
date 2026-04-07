@@ -9,6 +9,8 @@ class Settings(BaseSettings):
     collection_name: str = "faces"
     similarity_threshold: float = 0.6
     device: str = "cpu"
+    device_mtcnn: str = "CPU:0"
+    logging_level: int = 20  # INFO
 
     model_config = SettingsConfigDict(
         env_file=".env",
